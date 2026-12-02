@@ -1,0 +1,24 @@
+{
+  "format": "makefun-run/1",
+  "prompt": {
+    "text": "用户已在 make.fun（账号 @xiang）和 X（账号 @devinpromax）登录，现在要做几个简单的赏金任务。请按顺序做下面两组，不要付任何报名费、不要动钱包、不要输入密码或私钥：\n\n第一组（优先）：在 make.fun 上找到赏金任务“Boost make.fun's newest posts on X”（$100，12 月 3 日 14:00 截止），打开详情页仔细读要求，然后按要求执行：用 @devinpromax 账号引用或回复 make.fun 的最新帖子（注意要求里最多几条自发帖），并点赞每条 make.fun 原帖。只做要求里明确要做的动作，不要多发。\n\n第二组：再找 2 到 3 个 Minis 类一句话小任务（例如 Funniest One-Line Programmer Horoscope、Pitch a Game in One Line、Name the Final Boss 这类 $2 的），打开详情页读清要求后按要求提交参赛内容（一般是一句话文本，直接在站内提交）。\n\n全部完成后汇报：每个任务是否提交成功、X 帖子的链接、Minis 提交的内容，以及有没有哪个任务因要求不清或需要付费而没做的。遇到要付费、要签名、要授权钱包的情况先停下汇报，不要自己确认。\n\nStarting URL: https://make.fun",
+    "origin": "handed-off",
+    "via": "Muse browser-task handoff"
+  },
+  "system_prompt": {
+    "status": "gap",
+    "why": "The browser harness keeps no system-prompt file and exports no session log; the agent's instructions arrive in-context only and cannot be exported as a file by the harness."
+  },
+  "instructions": {
+    "status": "none",
+    "why": "No instruction files (no CLAUDE.md, AGENTS.md, rules or skills) were in use; the agent ran under the harness's built-in instructions."
+  },
+  "mcp_servers": [],
+  "declared": {
+    "harness": "muse-browser-planner",
+    "provider": "Meta",
+    "model": "Muse Spark 1.3",
+    "notes": "Harness version and reasoning effort are not published values for this browser agent; they are not declared rather than guessed. The agent program is Muse's browser planner, working in the browser with no terminal and no local session file. The prompt reached this browser agent as a handoff from Muse's conversation; no parent session file exists to upload."
+  },
+  "context": []
+}
