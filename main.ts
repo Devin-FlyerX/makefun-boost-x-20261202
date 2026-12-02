@@ -20,9 +20,13 @@ if (posts.length !== 4) {
   throw new Error(`expected 4 posts, found ${posts.length}`);
 }
 const seen = new Set();
+const statusPattern = /^https:\/\/x\.com\/DevinProMax\/status\/[0-9]+$/;
 for (const url of posts) {
   if (typeof url !== "string" || !url.startsWith("https://x.com/DevinProMax/status/")) {
     throw new Error(`unexpected post URL: ${url}`);
+  }
+  if (!statusPattern.test(url)) {
+    throw new Error(`post URL has an unexpected shape: ${url}`);
   }
   if (seen.has(url)) {
     throw new Error(`duplicate post URL: ${url}`);
